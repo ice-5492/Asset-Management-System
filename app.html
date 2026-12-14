@@ -36,7 +36,6 @@
         <button class="tab-btn" onclick="switchTab('dashboard')">📊 Dashboard สรุปผล (Admin)</button>
     </div>
 
-    <!-- หน้าบันทึกข้อมูล -->
     <div id="record" class="content active">
         <h2>บันทึกความต้องการวัสดุ</h2>
         <div class="form-group">
@@ -64,13 +63,12 @@
         </div>
 
         <div class="form-group">
-            <label>📦 เลือกรายการวัสดุ (17 รายการล่าสุด):</label>
+            <label>📦 เลือกรายการวัสดุ (14 รายการพร้อมเบิก):</label>
             <select id="inputItem" onchange="validateSerialInput()">
                 <option value="สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 6-PIN (สำหรับเครื่อง ยี่ห้อ EDAN, Mindray)">สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 6-PIN (สำหรับเครื่อง ยี่ห้อ EDAN, Mindray)</option>
                 <option value="สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 7-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)">สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 7-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)</option>
                 <option value="สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 8-PIN (สำหรับเครื่อง ยี่ห้อ PHILIPS, Philips Goldway)">สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบหนีบนิ้ว 8-PIN (สำหรับเครื่อง ยี่ห้อ PHILIPS, Philips Goldway)</option>
                 <option value="สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบสวมนิ้ว 8-PIN (สำหรับเครื่อง ยี่ห้อ Philips, Philips Goldway)">สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบสวมนิ้ว 8-PIN (สำหรับเครื่อง ยี่ห้อ Philips, Philips Goldway)</option>
-                <option value="สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบกระดุม 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips Goldway)">สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบกระดุม 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips Goldway)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ PHILIPS)">สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ PHILIPS)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบกระดุม 6-PIN (สำหรับเครื่อง ยี่ห้อ EDAN)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบกระดุม 6-PIN (สำหรับเครื่อง ยี่ห้อ EDAN)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 6-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 6-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)</option>
@@ -79,10 +77,8 @@
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Mindray)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips Goldway)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN (สำหรับเครื่อง ยี่ห้อ Philips Goldway)</option>
-                <option value="สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบสวมนิ้ว 8-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)">สายวัดความเข้มข้นของออกซิเจนในเลือด (SpO2 Sensor) แบบสวมนิ้ว 8-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบหนีบ 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)">สายวัดคลื่นไฟฟ้าหัวใจ (3 Lead ECG Cable) แบบหนีบ 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)</option>
                 <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบกระดุม 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบกระดุม 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)</option>
-                <option value="สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)">สายวัดคลื่นไฟฟ้าหัวใจ (5 Lead ECG Cable) แบบหนีบ 12-PIN สายแท้ (สำหรับเครื่อง ยี่ห้อ Philips)</option>
             </select>
         </div>
 
@@ -102,7 +98,6 @@
         <p id="saveMsg" style="text-align: center; font-weight: bold; display: none;"></p>
     </div>
 
-    <!-- หน้า Dashboard -->
     <div id="dashboard" class="content">
         <h2>Dashboard สรุปยอดรวมออนไลน์</h2>
         <div id="dashboardResult" class="dashboard-card">
@@ -112,7 +107,6 @@
 </div>
 
 <script>
-    // อัปเดต Web App URL ใหม่ล่าสุดเรียบร้อยแล้ว
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwsYgR8kS1otK1j7vqXIfKJ_j_yF0qoQq_J9B__fSlEX2u7Fy46iNWvO72lH78YKZTFIw/exec";
     
     let historyRecords = [];
@@ -267,14 +261,13 @@
         msg.style.color = '#005088';
         msg.innerText = "⏳ กำลังส่งข้อมูลไปยังระบบกลาง...";
 
-        // ส่งข้อมูลโดยเรียงลำดับ A ถึง F ตรงตามตาราง Google Sheets
         const payload = new URLSearchParams();
-        payload.append('date', date);        // A: วันที่
-        payload.append('item', item);        // B: รายการ
-        payload.append('serial', serial);    // C: หมายเลขครุภัณฑ์
-        payload.append('qty', qty);          // D: จำนวน
-        payload.append('name', name);        // E: ชื่อช่าง
-        payload.append('repairNo', repairNo);// F: เลขที่ใบส่งซ่อม
+        payload.append('date', date);
+        payload.append('item', item);
+        payload.append('serial', serial);
+        payload.append('qty', qty);
+        payload.append('name', name);
+        payload.append('repairNo', repairNo);
 
         fetch(GOOGLE_SCRIPT_URL, {
             method: 'POST',
@@ -289,7 +282,7 @@
                 document.getElementById('inputSerial').value = '';
                 document.getElementById('serialValid').style.display = 'none';
                 btn.disabled = false;
-                fetchDatabase(); // โหลดข้อมูลใหม่เข้าสู่ความจำ
+                fetchDatabase();
                 setTimeout(() => msg.style.display = 'none', 3000);
             } else {
                 msg.style.color = 'red';
